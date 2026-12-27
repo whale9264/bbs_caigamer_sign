@@ -2,6 +2,8 @@
 
 一个运行在 Windows 本机的菜玩社区（[bbs.caigamer.cn](https://bbs.caigamer.cn/sign)）自动签到小工具：用本机 **Edge** 浏览器打开签到页并点击签到，读取结果后关闭浏览器退出。
 
+> **运行平台**：本程序目前只支持 Windows 系统，实机测试为 Windows 11 系统。
+
 > 菜玩新站是 **Lightsns** 单页应用，本项目面向新站编写，与旧版 XiunoBBS 时代的脚本不通用。
 
 ## 功能特性
