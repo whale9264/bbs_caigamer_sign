@@ -113,8 +113,6 @@ python bbs_caigamer_sign.py --login
 python bbs_caigamer_sign.py --status
 ```
 
-打包脚本会生成单文件版（`dist\菜玩签到.exe`）与免安装文件夹版（`dist\免安装版\`）；发布时使用文件夹版，并去掉运行产生的 `edge_profile`、`logs`、`_temp`。
-
 ## 常见问题
 
 **Q：提示「登录态无效」怎么办？**
