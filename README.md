@@ -172,3 +172,5 @@ python bbs_caigamer_sign.py --status
 本项目仅供学习交流与个人账号日常签到使用，与菜玩社区官方无关。请遵守网站使用规则；使用本工具产生的一切后果由使用者自行承担。
 
 本项目涉及的名称、商标、图标、界面截图等知识产权归各自权利人所有。**如有侵权，请及时通过 GitHub Issues 联系，我们将在核实后第一时间处理或删除相关内容。**
+
+如在使用中遇到 Bug 或有改进建议，欢迎通过 [GitHub Issues](https://github.com/whale9264/bbs_caigamer_sign/issues) 提交反馈。
